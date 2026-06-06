@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Bobadilla & Bautista S.A.S. — Especialistas en Spa y Detailing Automotriz. Protegemos, restauramos y conservamos la belleza de su vehículo."
+    />
+    <title>Bobadilla & Bautista S.A.S. | Spa & Detailing Automotriz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <img src="assets/logo.png" alt="logo" class="logo-img" style="width:100px;height:auto" aria-hidden="true">
+    <!-- <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+      <symbol id="logo-bb" viewBox="0 0 320 88" fill="none">
+        <linearGradient id="logo-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#2563eb"/>
+          <stop offset="100%" stop-color="#1d4ed8"/>
+        </linearGradient>
+        <linearGradient id="logo-red" x1="0%" y1="100%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#b91c1c"/>
+          <stop offset="100%" stop-color="#ef4444"/>
+        </linearGradient>
+        <linearGradient id="logo-shine" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+          <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+        <g transform="translate(4, 4)">
+          <path d="M36 4 L68 4 C76 4 80 8 80 16 L80 64 C80 72 76 76 68 76 L36 76 C28 76 24 72 24 64 L24 16 C24 8 28 4 36 4Z" fill="#0a0a0f" stroke="url(#logo-blue)" stroke-width="2"/>
+          <path d="M24 20 H80" stroke="url(#logo-red)" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M28 52 C34 46 42 44 52 44 C62 44 70 46 76 52" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" fill="none"/>
+          <circle cx="38" cy="56" r="5" fill="#111827" stroke="#e5e7eb" stroke-width="1.5"/>
+          <circle cx="66" cy="56" r="5" fill="#111827" stroke="#e5e7eb" stroke-width="1.5"/>
+          <circle cx="38" cy="56" r="2" fill="url(#logo-red)"/>
+          <circle cx="66" cy="56" r="2" fill="url(#logo-red)"/>
+          <path d="M34 44 L42 36 L58 34 L70 38 L76 44" stroke="#f8fafc" stroke-width="2" stroke-linejoin="round" fill="none"/>
+          <path d="M46 30 L50 24 L58 24 L62 30" stroke="url(#logo-blue)" stroke-width="1.5" fill="none"/>
+          <path d="M18 28 L24 22 L30 28" stroke="url(#logo-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M18 28 L18 36" stroke="url(#logo-red)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M58 26 L64 20" stroke="url(#logo-shine)" stroke-width="1.5" stroke-linecap="round"/>
+          <text x="52" y="22" fill="#f8fafc" font-family="Georgia, serif" font-size="11" font-weight="700">B&amp;B</text>
+        </g>
+        <text x="98" y="36" fill="#f8fafc" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="0.04em">BOBADILLA</text>
+        <text x="98" y="58" fill="#f8fafc" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="0.04em">&amp; BAUTISTA</text>
+        <text x="98" y="76" fill="#3b82f6" font-family="Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.28em">SPA · DETAILING · AUTOMOTRIZ</text>
+        <rect x="98" y="62" width="72" height="2" fill="url(#logo-red)" rx="1"/>
+      </symbol>
+    </svg> -->
+
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <div class="preloader" aria-hidden="true">
+      <div class="preloader__inner">
+        <div class="preloader__line"></div>
+        <svg class="logo preloader__logo" viewBox="0 0 320 88" aria-hidden="true">
+          <use href="#logo-bb"/>
+        </svg>
+      </div>
+    </div>
+
+    <header class="header">
+      <nav class="nav container">
+        <a href="#inicio" class="nav__logo">
+          <svg class="logo" viewBox="0 0 320 88" role="img" aria-label="Bobadilla &amp; Bautista S.A.S.">
+            <use href="#logo-bb"/>
+          </svg>
+        </a>
+        <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav__links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#garantia">Garantía</a></li>
+          <li><a href="#contacto" class="nav__cta">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero__photo" role="img" aria-label="Detailing automotriz profesional"></div>
+        <div class="hero__bg">
+          <div class="hero__orb hero__orb--1"></div>
+          <div class="hero__orb hero__orb--2"></div>
+          <div class="hero__grid"></div>
+        </div>
+        <div class="hero__content container">
+          <p class="hero__eyebrow">Línea Automotriz</p>
+          <h1 class="hero__title">
+            <span class="hero__title-line">Especialistas en</span>
+            <span class="hero__title-line hero__title-line--accent">
+              <em>Spa & Detailing</em>
+            </span>
+            <span class="hero__title-line">Automotriz</span>
+          </h1>
+          <p class="hero__tagline">
+            Protegemos, restauramos y conservamos la belleza de su vehículo con
+            procesos especializados y productos de alta calidad.
+          </p>
+          <div class="hero__actions">
+            <a href="#servicios" class="btn btn--primary">Ver servicios</a>
+            <a href="#contacto" class="btn btn--ghost">Agendar cita</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-value">3</span>
+              <span class="hero__stat-label">Niveles de servicio</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">100%</span>
+              <span class="hero__stat-label">Atención personalizada</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-value">Premium</span>
+              <span class="hero__stat-label">Productos de excelencia</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero__scroll">
+          <span>Descubrir</span>
+          <div class="hero__scroll-line"></div>
+        </div>
+      </section>
+
+      <section id="nosotros" class="section about">
+        <div class="container">
+          <div class="section__header reveal">
+            <span class="section__eyebrow">Quiénes somos</span>
+            <h2 class="section__title">Excelencia en cada detalle</h2>
+          </div>
+          <div class="about__grid">
+            <div class="about__visual reveal">
+              <img
+                src="assets/vilkasss-hand-9965532_1920.jpg"
+                alt="Detallado profesional de vehículo"
+                loading="lazy"
+                width="960"
+                height="640"
+              />
+              <div class="about__badge">
+                <strong>+ Detalle</strong>
+                <span>Cuidado integral del vehículo</span>
+              </div>
+            </div>
+            <div class="about__content reveal">
+              <p>
+                <strong>Bobadilla & Bautista S.A.S.</strong> es una empresa
+                especializada en servicios de Spa y Detailing Automotriz,
+                enfocada en la limpieza, restauración, protección y conservación
+                estética de vehículos particulares, corporativos y de alta gama.
+              </p>
+              <p>
+                Nuestro compromiso es brindar una atención personalizada,
+                utilizando técnicas profesionales, equipos especializados y
+                productos de excelente calidad que permiten mantener el vehículo
+                en óptimas condiciones, prolongando su vida útil y conservando su
+                valor comercial.
+              </p>
+              <div class="about__cards">
+                <article class="glass-card">
+                  <div class="glass-card__icon"></div>
+                  <h3>Misión</h3>
+                  <p>
+                    Ofrecer servicios integrales de spa automotriz con altos
+                    estándares de calidad, garantizando la satisfacción de
+                    nuestros clientes mediante procesos especializados.
+                  </p>
+                </article>
+                <article class="glass-card">
+                  <div class="glass-card__icon"></div>
+                  <h3>Visión</h3>
+                  <p>
+                    Consolidarnos como empresa líder en spa y detailing a nivel
+                    nacional, reconocida por excelencia, innovación y compromiso
+                    con cada vehículo.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery" aria-label="Galería de trabajos">
+        <div class="container gallery__grid">
+          <figure class="gallery__item reveal">
+            <img src="assets/jlmedia-car-wash-3960877_1920.jpg" alt="Lavado automotriz profesional" loading="lazy" />
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="assets/kaboompics-cleaning-791544_1920.jpg" alt="Limpieza interior de vehículo" loading="lazy" />
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="assets/musaortac-street-5183446_1920.jpg" alt="Vehículo en acabado premium" loading="lazy" />
+          </figure>
+          <figure class="gallery__item reveal">
+            <img src="assets/hero.png" alt="Resultado de detailing automotriz" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <section id="servicios" class="section services">
+        <div class="container">
+          <div class="section__header reveal">
+            <span class="section__eyebrow">Nuestros servicios</span>
+            <h2 class="section__title">Tres niveles de cuidado premium</h2>
+            <p class="section__subtitle">
+              Desde el mantenimiento periódico hasta la protección de exhibición
+              para vehículos de alta gama.
+            </p>
+          </div>
+
+          <div class="services__grid">
+            <article class="service-card reveal" data-tier="plus">
+              <div class="service-card__media">
+                <img src="assets/jlmedia-car-wash-3960877_1920.jpg" alt="Spa Plus" loading="lazy" />
+              </div>
+              <div class="service-card__body">
+                <div class="service-card__badge">Esencial</div>
+                <h3 class="service-card__title">Spa Plus</h3>
+                <p class="service-card__desc">
+                  Mantenimiento periódico y conservación de la apariencia general del vehículo.
+                </p>
+                <ul class="service-card__list">
+                  <li>Spa exterior especializado</li>
+                  <li>Limpieza de rines y llantas</li>
+                  <li>Aspirado general interior</li>
+                  <li>Limpieza de tablero y paneles</li>
+                  <li>Limpieza de vidrios internos y externos</li>
+                  <li>Aplicación de abrillantador para llantas</li>
+                  <li>Aromatización interior</li>
+                </ul>
+                <div class="service-card__benefits">
+                  <h4>Beneficios</h4>
+                  <ul>
+                    <li>Apariencia limpia y agradable</li>
+                    <li>Elimina suciedad superficial</li>
+                    <li>Conserva acabados interiores</li>
+                    <li>Protege la pintura contra contaminantes</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card service-card--featured reveal" data-tier="premium">
+              <div class="service-card__media">
+                <img src="assets/kaboompics-cleaning-791544_1920.jpg" alt="Spa Premium" loading="lazy" />
+              </div>
+              <div class="service-card__body">
+                <div class="service-card__badge">Recomendado</div>
+                <h3 class="service-card__title">Spa Premium</h3>
+                <p class="service-card__desc">
+                  Limpieza profunda y restauración estética avanzada para un acabado superior.
+                </p>
+                <ul class="service-card__list">
+                  <li>Todos los servicios del Spa Plus</li>
+                  <li>Lavado técnico de carrocería</li>
+                  <li>Descontaminación de pintura</li>
+                  <li>Tratamiento de brillo y encerado premium</li>
+                  <li>Limpieza profunda de tapicería</li>
+                  <li>Restauración de plásticos interiores</li>
+                  <li>Protección UV para superficies internas</li>
+                  <li>Tratamiento hidrofóbico para vidrios</li>
+                </ul>
+                <div class="service-card__benefits">
+                  <h4>Beneficios</h4>
+                  <ul>
+                    <li>Recupera el brillo natural</li>
+                    <li>Elimina residuos incrustados</li>
+                    <li>Mejora apariencia interior y exterior</li>
+                    <li>Mayor protección ambiental</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card reveal" data-tier="alta">
+              <div class="service-card__media">
+                <img src="assets/musaortac-street-5183446_1920.jpg" alt="Spa Gama Alta" loading="lazy" />
+              </div>
+              <div class="service-card__body">
+                <div class="service-card__badge">Exclusivo</div>
+                <h3 class="service-card__title">Spa Gama Alta</h3>
+                <p class="service-card__desc">
+                  Servicio más completo para vehículos de lujo, deportivos y clientes exigentes.
+                </p>
+                <ul class="service-card__list">
+                  <li>Todos los servicios del Spa Premium</li>
+                  <li>Corrección técnica de pintura</li>
+                  <li>Pulido profesional multicapa</li>
+                  <li>Sellado cerámico de alta resistencia</li>
+                  <li>Restauración de farolas</li>
+                  <li>Tratamiento de cuero premium</li>
+                  <li>Protección de rines y plásticos</li>
+                  <li>Tratamiento hidrofóbico completo</li>
+                  <li>Inspección final de calidad</li>
+                </ul>
+                <div class="service-card__benefits">
+                  <h4>Beneficios</h4>
+                  <ul>
+                    <li>Máxima protección de pintura</li>
+                    <li>Conservación del valor comercial</li>
+                    <li>Acabado de exhibición</li>
+                    <li>Protección prolongada UV y ambiental</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="garantia" class="section guarantee">
+        <div class="container">
+          <div class="guarantee__inner reveal">
+            <div class="guarantee__visual">
+              <img
+                src="assets/joebu-art-auto-788747_1920.jpg"
+                alt="Vehículo restaurado con acabado profesional"
+                loading="lazy"
+              />
+            </div>
+            <div class="guarantee__content-wrap">
+              <div class="guarantee__content">
+                <span class="section__eyebrow">Nuestra garantía</span>
+                <h2 class="section__title">Compromiso de servicio</h2>
+                <p>
+                  En Bobadilla & Bautista S.A.S. garantizamos la ejecución
+                  profesional de cada fase del proceso mediante protocolos de
+                  calidad y supervisión permanente.
+                </p>
+                <p class="guarantee__quote">
+                  "Más que lavar vehículos, preservamos su inversión."
+                </p>
+              </div>
+              <ul class="guarantee__list">
+                <li class="guarantee__item reveal">Evaluación previa del vehículo</li>
+                <li class="guarantee__item reveal">Productos especializados</li>
+                <li class="guarantee__item reveal">Procedimientos seguros por superficie</li>
+                <li class="guarantee__item reveal">Personal capacitado</li>
+                <li class="guarantee__item reveal">Atención personalizada</li>
+                <li class="guarantee__item reveal">Inspección de calidad pre-entrega</li>
+                <li class="guarantee__item reveal">Seguimiento de satisfacción</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why">
+        <div class="container">
+          <div class="section__header reveal">
+            <span class="section__eyebrow">¿Por qué elegirnos?</span>
+            <h2 class="section__title">La diferencia está en el detalle</h2>
+          </div>
+          <div class="why__grid">
+            <div class="why__item reveal"><span>01</span> Atención personalizada</div>
+            <div class="why__item reveal"><span>02</span> Procesos estandarizados</div>
+            <div class="why__item reveal"><span>03</span> Productos de alta calidad</div>
+            <div class="why__item reveal"><span>04</span> Protección garantizada</div>
+            <div class="why__item reveal"><span>05</span> Personal especializado</div>
+            <div class="why__item reveal"><span>06</span> Técnicas de última generación</div>
+            <div class="why__item reveal"><span>07</span> Compromiso con la excelencia</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="section contact">
+        <div class="container">
+          <div class="contact__info reveal">
+            <span class="section__eyebrow">Contacto</span>
+            <h2 class="section__title">Agenda tu servicio</h2>
+            <p>
+              Servicios a domicilio y en nuestros centros especializados.
+              Contáctanos por teléfono para programar tu cita.
+            </p>
+            <div class="contact__details">
+              <a href="tel:+573213280713" class="contact__link">
+                <span class="contact__label">Teléfono</span>
+                <span>321 328 0713 · 322 309 7839</span>
+              </a>
+              <div class="contact__link">
+                <span class="contact__label">Servicio</span>
+                <span>A domicilio y en centro de servicios</span>
+              </div>
+              <div class="contact__link">
+                <span class="contact__label">Sede Suba</span>
+                <span>Calle 134 con Av. Suba</span>
+              </div>
+              <div class="contact__link">
+                <span class="contact__label">Sede San Cayetano</span>
+                <span>Centro Comercial San Cayetano, Calle 26</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <svg class="logo logo--footer" viewBox="0 0 320 88" role="img" aria-label="Bobadilla &amp; Bautista">
+            <use href="#logo-bb"/>
+          </svg>
+          <p class="footer__tagline">Línea Automotriz — Spa &amp; Detailing Automotriz</p>
+        </div>
+        <p class="footer__copy">&copy; 2026 Bobadilla & Bautista S.A.S. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/animejs@4.4.1/dist/bundles/anime.umd.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

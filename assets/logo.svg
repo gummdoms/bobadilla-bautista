@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 88" fill="none">
+  <defs>
+    <linearGradient id="bb-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="bb-red" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="bb-shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4, 4)">
+    <path d="M36 4 L68 4 C76 4 80 8 80 16 L80 64 C80 72 76 76 68 76 L36 76 C28 76 24 72 24 64 L24 16 C24 8 28 4 36 4Z" fill="#0a0a0f" stroke="url(#bb-blue)" stroke-width="2"/>
+    <path d="M24 20 H80" stroke="url(#bb-red)" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M28 52 C34 46 42 44 52 44 C62 44 70 46 76 52" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="38" cy="56" r="5" fill="#111827" stroke="#e5e7eb" stroke-width="1.5"/>
+    <circle cx="66" cy="56" r="5" fill="#111827" stroke="#e5e7eb" stroke-width="1.5"/>
+    <circle cx="38" cy="56" r="2" fill="url(#bb-red)"/>
+    <circle cx="66" cy="56" r="2" fill="url(#bb-red)"/>
+    <path d="M34 44 L42 36 L58 34 L70 38 L76 44" stroke="#f8fafc" stroke-width="2" stroke-linejoin="round" fill="none"/>
+    <path d="M46 30 L50 24 L58 24 L62 30" stroke="url(#bb-blue)" stroke-width="1.5" fill="none"/>
+    <path d="M18 28 L24 22 L30 28" stroke="url(#bb-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M18 28 L18 36" stroke="url(#bb-red)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M58 26 L64 20" stroke="url(#bb-shine)" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="52" y="22" fill="#f8fafc" font-family="Georgia, serif" font-size="11" font-weight="700">B&amp;B</text>
+  </g>
+  <text x="98" y="36" fill="#f8fafc" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="0.04em">BOBADILLA</text>
+  <text x="98" y="58" fill="#f8fafc" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="0.04em">&amp; BAUTISTA</text>
+  <text x="98" y="76" fill="#3b82f6" font-family="Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.28em">SPA · DETAILING · AUTOMOTRIZ</text>
+  <rect x="98" y="62" width="72" height="2" fill="url(#bb-red)" rx="1"/>
+</svg>

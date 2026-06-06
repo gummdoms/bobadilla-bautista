@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" fill="none">
+  <defs>
+    <linearGradient id="icon-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="icon-red" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="88" height="88" rx="18" fill="#07070a"/>
+  <path d="M12 18 H76 C80 18 82 20 82 24 V64 C82 68 80 70 76 70 H12 C8 70 6 68 6 64 V24 C6 20 8 18 12 18Z" fill="#0f1117" stroke="url(#icon-blue)" stroke-width="2"/>
+  <path d="M6 28 H82" stroke="url(#icon-red)" stroke-width="2.5"/>
+  <path d="M14 58 C20 52 28 50 44 50 C60 50 68 52 74 58" stroke="#e5e7eb" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <circle cx="26" cy="58" r="5" fill="#111827" stroke="#e5e7eb" stroke-width="1.5"/>
+  <circle cx="62" cy="58" r="5" fill="#111827" stroke="#e5e7eb" stroke-width="1.5"/>
+  <circle cx="26" cy="58" r="2" fill="url(#icon-red)"/>
+  <circle cx="62" cy="58" r="2" fill="url(#icon-red)"/>
+  <path d="M20 46 L30 36 L50 34 L66 38 L74 46" stroke="#f8fafc" stroke-width="2" stroke-linejoin="round" fill="none"/>
+  <path d="M36 30 L40 24 L48 24 L52 30" stroke="url(#icon-blue)" stroke-width="1.5" fill="none"/>
+  <path d="M10 34 L16 28 L22 34" stroke="url(#icon-red)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M10 34 V42" stroke="url(#icon-red)" stroke-width="2" stroke-linecap="round"/>
+  <text x="44" y="22" text-anchor="middle" fill="#f8fafc" font-family="Georgia, serif" font-size="12" font-weight="700">B&amp;B</text>
+</svg>
